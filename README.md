@@ -46,7 +46,6 @@ I work with technologies across software development, web applications, and IoT.
 
 - **Lead Software Developer — DevSoc**
 - University Culture Team
-- Student Welfare Office (SWO)
 - IEEE Computer Society
 - Google Student Community
 - Sports Representative
